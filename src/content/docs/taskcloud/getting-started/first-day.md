@@ -1,38 +1,27 @@
 ---
-title: Quick start in 4 steps
-description: "Start with TaskCloud in 10 minutes: sign up free, add your team, add the first tasks, and follow the day on the Today page."
+title: Get started
+description: "Start with TaskCloud in three steps: sign up free, add your team, add tasks. Then follow the day on your phone."
 sidebar:
   order: 0
   badge: Start here
 ---
 
-About 10 minutes. TaskCloud works the same on a phone and a computer.
+Three steps. About 10 minutes. Free.
 
-**[Sign up free](https://taskcloud.saravanaagroup.com/signup)** · Already have an account? [Sign in](https://taskcloud.saravanaagroup.com/login)
+**[Sign up free →](https://taskcloud.saravanaagroup.com/signup)**
 
-## 1. Sign up
+## 1. Add your team
 
-Two short steps: your account (Google or email), then your company's name.
+**Team.** A name and login for each person, as Owner or Staff.
 
-## 2. Add your team
+## 2. Add tasks
 
-**Team** (top menu): add each person with a name and a login. Choose **Owner** (sees everything) or **Staff**
-(sees their own tasks). Each person gets a password to change at first sign-in. You can stop a person's access at
-any time.
+**Add task.** What, who and when. Add a place and it opens directions on the phone.
 
-## 3. Add tasks
+## 3. Follow the day
 
-**Add task**: what to do (for example *Fix the motor at SF-1*), who does it, the day (today, tomorrow or a date),
-and if needed the place, a mobile number and a note. The place opens directions on the phone.
+**Today** shows the next task, with one tap to **Start** and **Done**. **Report** shows what was done, late or missed.
 
-## 4. Follow the day
-
-- **Today**: the next task and one-tap **Start** and **Done**.
-- **All tasks**: search and filter everything.
-- **Schedule**: the week or the month at a glance.
-- **Report**: what was done, late or missed, by person.
-
-:::tip[On the phone]
-Open TaskCloud in the phone's browser and choose **Add to Home Screen**. It then opens like an app, and can
-remind people when a task is due.
+:::tip
+On a phone, choose **Add to Home Screen**. TaskCloud then opens like an app and reminds people when a task is due.
 :::

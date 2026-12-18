@@ -14,3 +14,13 @@
 	--sl-color-accent-high: #0f2747;
 }
 .site-title img { height: 2rem; width: auto; }
+
+/* Screenshots: rounded, a hairline edge and a soft shadow, so the app reads as a picture of a screen */
+.sl-markdown-content img[src*="/_astro/"], .sl-markdown-content img.shot {
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--sl-color-gray-5) 60%, transparent);
+  box-shadow: 0 12px 32px -12px rgb(15 39 71 / 0.25);
+}
+.sl-markdown-content img.phone { display: block; margin-inline: auto; width: 280px; border-radius: 28px; }
+/* Steps: a short line under each heading, then the picture */
+.sl-markdown-content h2 + p { font-size: 1.05rem; }

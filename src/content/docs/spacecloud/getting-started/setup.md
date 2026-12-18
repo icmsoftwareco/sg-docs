@@ -1,52 +1,35 @@
 ---
-title: Quick start in 6 steps
-description: "Set up SpaceCloud for your hall: sign up free, add your hall profile, spaces and time slots, rules and rates, packages and staff, then take your first enquiry."
+title: Get started
+description: "Set up SpaceCloud for your hall or event venue in five steps: your venue, spaces and prices, rules, your team, then your first booking."
 sidebar:
   order: 0
   badge: Start here
 ---
 
-About 30 minutes, once. **Hall setup** lists every step with a tick when it is done; each step below names its page.
+Five steps. About 30 minutes. **Hall setup** ticks each one off as you go.
 
-**[Sign up free](https://spacecloud.saravanaagroup.com/signup)** · Already have an account? [Sign in](https://spacecloud.saravanaagroup.com/login)
+**[Sign up free →](https://spacecloud.saravanaagroup.com/signup)**
 
-## 1. Sign up
+## 1. Your venue
 
-Fill in your name, your hall's name and its town. You land on the **Dashboard**.
+**Business profile.** Logo, address, phone and payment details. They appear on every quote and receipt.
 
-## 2. Business profile
+## 2. Spaces and prices
 
-**Settings → Business profile**: logo, address, phone, GST number and UPI ID. They are printed on quotes,
-invoices and receipts, and the UPI ID makes the payment QR code.
+**Spaces and time slots**, then **Hall rent.** Each space, the slots you book, and the price for busy days, weekends and other days.
 
-## 3. Spaces, slots and hall rent
+## 3. Your rules
 
-**Settings → Spaces, slots & hall rent**: add each space (main hall, dining hall, rooms), the time slots you book
-(for example *Morning* and *Evening*), and the rent for muhurtham days, weekends and other days.
+**Rules and rates.** How long a hold lasts, the advance, when the balance is due, and refunds.
 
-## 4. Rules and rates
+## 4. Your team
 
-**Settings → Rules & rates**: how long a hold lasts, the cleaning gap between events, the advance percentage,
-when the balance is due, the most discount staff can give, and the cancellation refunds.
+**Users and roles.** A login for each manager and staff member. Turn one off in a tap.
 
-## 5. Packages, services and staff
+## 5. Your first booking
 
-- **Settings → Packages** and **Services**: what you offer besides the hall (food, decoration, sound) and their
-  prices.
-- **Hall setup → Users and roles**: a login for the hall manager and each staff member. You can turn a login off
-  in one tap.
+**New enquiry**, then **Hold a date.** When the advance is paid, it becomes a booking, with a receipt to send.
 
-## 6. Your first enquiry and booking
-
-**New enquiry**: the caller's name, mobile, the date and the event. Open the enquiry and press **Hold a date** to
-keep the date for them; when they pay the advance it becomes a booking, with a receipt to print or send on WhatsApp.
-
-:::tip[Practise first]
-Ask us for a practice hall with sample bookings, so your staff can try everything without touching real data.
+:::tip
+Want to practise first? Ask us for a practice venue with sample bookings.
 :::
-
-## Next
-
-- [Your first day](/spacecloud/getting-started/first-day/)
-- [A new booking, from call to confirmed](/spacecloud/how-to/new-booking/)
-- [Taking payments](/spacecloud/how-to/payments/)
