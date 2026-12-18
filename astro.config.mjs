@@ -10,6 +10,7 @@ const product = (label, dir) => ({
 		{ slug: `${dir}` },
 		{ label: 'Getting started', items: [{ autogenerate: { directory: `${dir}/getting-started` } }] },
 		{ label: 'How-to guides', items: [{ autogenerate: { directory: `${dir}/how-to` } }] },
+		...(dir === 'rentcloud' ? [{ label: 'Guides for owners', items: [{ autogenerate: { directory: `${dir}/guides` } }] }] : []),
 		{ slug: `${dir}/faq` },
 		{ slug: `${dir}/release-notes` },
 	],
