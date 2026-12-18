@@ -1,5 +1,6 @@
 ---
 title: New Money (beta)
+description: "New Money (beta) in RentCloud: a cleaner layout for sales, purchases, accounting, banking and reports. Your records stay the same."
 sidebar:
   order: 8
 ---

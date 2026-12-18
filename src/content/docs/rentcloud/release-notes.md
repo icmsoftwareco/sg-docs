@@ -1,6 +1,6 @@
 ---
 title: Release notes
-description: Every RentCloud release, newest first.
+description: "RentCloud release notes: every version of the rental management app, newest first."
 sidebar:
   order: 99
 ---

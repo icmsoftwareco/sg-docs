@@ -1,6 +1,6 @@
 ---
 title: Release notes
-description: Every TaskCloud release, newest first.
+description: "TaskCloud release notes: every version of the free team task app, newest first."
 sidebar:
   order: 99
 ---

@@ -1,5 +1,6 @@
 ---
 title: Your daily routine
+description: "The 10-minute daily routine in RentCloud: send WhatsApp messages, record rent by pasting the bank SMS, log calls and enter vendor bills."
 sidebar:
   order: 1
 ---

@@ -1,5 +1,6 @@
 ---
 title: The event day
+description: "The event day: a guide to SpaceCloud, the Saravanaa Group app."
 sidebar:
   order: 5
 ---

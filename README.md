@@ -46,3 +46,21 @@ npm run build      # checks every page and builds the search index
 - `src/styles/brand.css`: navy and gold colours
 - `src/components/Footer.astro`: the brand footer (product cards, links, ©)
 - `public/logos/`: product logos
+
+## Search engines (SEO)
+
+Already done for every page, nothing to remember:
+
+- **Title:** `Page – Product Help | Saravanaa Group` (set in `src/routeData.ts`), so the product and group names are in
+  every search result.
+- **Description:** the `description:` line at the top of each page is the grey text under the link in Google. Write
+  one for every new page: one sentence, under 160 characters, naming the product and what the page helps with.
+- **Sitemap** (`/sitemap-index.xml`) and `robots.txt` are made by the build.
+- **Share picture:** `public/og.png` (1200×630) shows when a link is pasted into WhatsApp, LinkedIn or Facebook.
+- **Structured data:** Saravanaa Group as the organisation, and RentCloud, SpaceCloud, TaskCloud and PayCloud as its
+  apps, so Google can connect the names.
+- **Tamil:** a Tamil page that is still the English text tells Google to use the English page, so nothing counts as
+  a copy. Once translated, it is listed in its own right.
+
+After the site is live, add it to [Google Search Console](https://search.google.com/search-console) as a domain
+property and submit `https://docs.saravanaagroup.com/sitemap-index.xml`.

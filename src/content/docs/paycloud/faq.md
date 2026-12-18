@@ -1,5 +1,6 @@
 ---
 title: Quick answers
+description: "Quick answers: a guide to PayCloud, the Saravanaa Group app."
 sidebar:
   order: 2
 ---

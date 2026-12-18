@@ -1,6 +1,6 @@
 ---
 title: Release notes
-description: Every PayCloud release, newest first.
+description: "PayCloud release notes, newest first."
 sidebar:
   order: 99
 ---

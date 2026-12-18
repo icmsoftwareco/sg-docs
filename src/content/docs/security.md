@@ -1,6 +1,6 @@
 ---
 title: Security and trust
-description: How we keep your data safe.
+description: "How Saravanaa Group apps keep your data safe: separate data per business, hashed passwords, two-factor sign-in, roles, audit and backups."
 ---
 
 A short public summary. Customers can ask for the full quality, security and non-functional requirements report.

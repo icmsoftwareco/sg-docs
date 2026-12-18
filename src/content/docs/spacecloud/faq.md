@@ -1,5 +1,6 @@
 ---
 title: Quick answers
+description: "Quick answers: a guide to SpaceCloud, the Saravanaa Group app."
 sidebar:
   order: 7
 ---

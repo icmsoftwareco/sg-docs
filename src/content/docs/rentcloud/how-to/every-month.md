@@ -1,5 +1,6 @@
 ---
 title: Every month
+description: "Monthly rent in RentCloud: automatic invoices, WhatsApp reminders, late fees, month-end reports, renewals and the tenant app."
 sidebar:
   order: 5
 ---

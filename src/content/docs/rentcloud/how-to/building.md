@@ -1,5 +1,6 @@
 ---
 title: The building and each apartment
+description: "See every apartment and shop in RentCloud: occupancy, vacancy loss, rent roll, repairs with photos and move-in condition reports."
 sidebar:
   order: 3
 ---

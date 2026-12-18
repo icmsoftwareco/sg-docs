@@ -1,5 +1,6 @@
 ---
 title: Add a task
+description: "Add a task: a guide to TaskCloud, the Saravanaa Group app."
 sidebar:
   order: 2
 ---

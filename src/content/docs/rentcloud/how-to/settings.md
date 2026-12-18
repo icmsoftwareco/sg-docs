@@ -1,5 +1,6 @@
 ---
 title: Settings
+description: "RentCloud settings for owners: users and access, delete or undo, audit report, scheduled jobs, WhatsApp and email."
 sidebar:
   order: 7
 ---

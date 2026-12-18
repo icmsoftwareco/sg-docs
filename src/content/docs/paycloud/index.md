@@ -1,6 +1,6 @@
 ---
 title: PayCloud
-description: What PayCloud does and where to start.
+description: "PayCloud by Saravanaa Group: payments for every Saravanaa Group business. Coming soon."
 sidebar:
   label: Overview
   order: 0

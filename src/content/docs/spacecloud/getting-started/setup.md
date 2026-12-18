@@ -1,5 +1,6 @@
 ---
 title: One-time set-up
+description: "One-time set-up: a guide to SpaceCloud, the Saravanaa Group app."
 sidebar:
   order: 2
 ---

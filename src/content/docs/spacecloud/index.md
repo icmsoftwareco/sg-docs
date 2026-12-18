@@ -1,6 +1,6 @@
 ---
 title: SpaceCloud
-description: What SpaceCloud does and where to start.
+description: "SpaceCloud by Saravanaa Group: bookings for wedding halls and event venues. Enquiries, holds, payments, event day and settlement."
 sidebar:
   label: Overview
   order: 0

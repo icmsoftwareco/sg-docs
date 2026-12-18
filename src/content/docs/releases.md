@@ -1,6 +1,6 @@
 ---
 title: What's new
-description: The latest version of every app.
+description: "What's new in RentCloud, SpaceCloud, TaskCloud and PayCloud: the latest version of every Saravanaa Group app."
 ---
 
 The newest release of each app. Every app shows its version at the foot of the menu and on its Help page.

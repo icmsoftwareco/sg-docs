@@ -24,6 +24,53 @@ export default defineConfig({
 			favicon: '/logos/rentcloud.svg',
 			customCss: ['./src/styles/brand.css'],
 			components: { Footer: './src/components/Footer.astro' },
+			routeMiddleware: './src/routeData.ts',
+			description: 'Guides, quick answers and release notes for RentCloud, SpaceCloud, TaskCloud and PayCloud by Saravanaa Group.',
+			head: [
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravanaagroup.com/og.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.saravanaagroup.com/og.png' } },
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#0f2747' } },
+				{
+					tag: 'script',
+					attrs: { type: 'application/ld+json' },
+					content: JSON.stringify({
+						'@context': 'https://schema.org',
+						'@graph': [
+							{
+								'@type': 'Organization',
+								'@id': 'https://saravanaagroup.com/#org',
+								name: 'Saravanaa Group',
+								url: 'https://saravanaagroup.com',
+								logo: 'https://saravanaagroup.com/brand/logo.webp',
+							},
+							{
+								'@type': 'WebSite',
+								name: 'Saravanaa Group Help Centre',
+								url: 'https://docs.saravanaagroup.com/',
+								publisher: { '@id': 'https://saravanaagroup.com/#org' },
+								inLanguage: ['en', 'ta'],
+							},
+							...[
+								['RentCloud', 'https://rentcloud.saravanaagroup.com', 'Rental management for apartments and shops'],
+								['SpaceCloud', 'https://spacecloud.saravanaagroup.com', 'Bookings for wedding halls and event venues'],
+								['TaskCloud', 'https://taskcloud.saravanaagroup.com', 'Free task app for field teams'],
+								['PayCloud', 'https://paycloud.saravanaagroup.com', 'Payments for businesses'],
+							].map(([name, url, description]) => ({
+								'@type': 'SoftwareApplication',
+								name,
+								url,
+								description,
+								applicationCategory: 'BusinessApplication',
+								operatingSystem: 'Web, Android, iOS',
+								publisher: { '@id': 'https://saravanaagroup.com/#org' },
+							})),
+						],
+					}),
+				},
+			],
 			defaultLocale: 'root',
 			locales: {
 				root: { label: 'English', lang: 'en' },

@@ -1,6 +1,6 @@
 ---
 title: TaskCloud
-description: What TaskCloud does and where to start.
+description: "TaskCloud by Saravanaa Group: a free task app for field teams. Every task has a time, a place and a person; Start and Done on the phone."
 sidebar:
   label: Overview
   order: 0

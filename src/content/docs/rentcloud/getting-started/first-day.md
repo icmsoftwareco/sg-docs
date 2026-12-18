@@ -1,5 +1,6 @@
 ---
 title: Your first day
+description: "Start using RentCloud, the rental management app: sign in, find your way around the menu and the bell, and see what owners and staff can do."
 sidebar:
   order: 1
 ---

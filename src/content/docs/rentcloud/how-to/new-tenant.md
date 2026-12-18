@@ -1,5 +1,6 @@
 ---
 title: A new tenant, first call to move-in
+description: "Take a new tenant from first call to move-in in RentCloud: interested, details, token booking, rental agreement and move-in check."
 sidebar:
   order: 2
 ---

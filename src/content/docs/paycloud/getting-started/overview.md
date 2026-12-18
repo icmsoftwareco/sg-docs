@@ -1,5 +1,6 @@
 ---
 title: What PayCloud will do
+description: "What PayCloud will do: a guide to PayCloud, the Saravanaa Group app."
 sidebar:
   order: 1
 ---

@@ -1,6 +1,6 @@
 ---
 title: Quick answers
-description: Short answers to common RentCloud questions.
+description: "Quick answers for RentCloud: find a tenant, see who owes rent, record a payment, cancel an invoice, pay a vendor and more."
 ---
 
 - **Is the latest update live?** Help (top of this page) or the bottom of the expanded menu shows **Version** (the change’s short code), when it was built and the latest change. A new version appears there a few minutes after an update is pushed.

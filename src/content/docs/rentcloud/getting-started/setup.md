@@ -1,5 +1,6 @@
 ---
 title: One-time set-up
+description: "Set up RentCloud once: business details, owners, wings and apartments, rent rates, monthly charges, billing rules, accounts and users."
 sidebar:
   order: 2
 ---

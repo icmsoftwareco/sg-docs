@@ -1,6 +1,6 @@
 ---
 title: Release notes
-description: Every SpaceCloud release, newest first.
+description: "SpaceCloud release notes: every version of the event venue booking app, newest first."
 sidebar:
   order: 99
 ---

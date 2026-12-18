@@ -1,5 +1,6 @@
 ---
 title: When a tenant leaves
+description: "When a tenant leaves: notice, move-out check, walk-through, deposit settlement and a final report, all on one page in RentCloud."
 sidebar:
   order: 6
 ---

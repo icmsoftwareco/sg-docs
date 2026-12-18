@@ -1,5 +1,6 @@
 ---
 title: Take a booking
+description: "Take a booking: a guide to SpaceCloud, the Saravanaa Group app."
 sidebar:
   order: 3
 ---

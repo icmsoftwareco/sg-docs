@@ -1,5 +1,6 @@
 ---
 title: One rental agreement
+description: "Work with a rental agreement in RentCloud: overview, the agreement document from draft to signed, and the tenant's money."
 sidebar:
   order: 4
 ---

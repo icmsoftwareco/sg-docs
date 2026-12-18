@@ -1,5 +1,6 @@
 ---
 title: Expenses and bills
+description: "Expenses and bills: a guide to SpaceCloud, the Saravanaa Group app."
 sidebar:
   order: 6
 ---
