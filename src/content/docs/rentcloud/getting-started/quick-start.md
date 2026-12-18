@@ -48,7 +48,10 @@ Open RentCloud on your phone and choose **Add to Home Screen**. Everything works
 |---|---|---|
 | Money | Dollars | Rupees |
 | Rent paid by | Zelle, check, ACH, cash | UPI, bank transfer, cash |
-| Leases | Texas rules built in, or your signed copy | Printed agreement in English and Tamil or Telugu |
+| Leases | Texas rules built in, or your signed copy | Printed agreement in English and Tamil |
 | Property | Single homes or buildings | Apartments and shops |
+| Tenant language | English plus any of 20 | English plus any of 20 (Tamil first) |
 
 The country is chosen when you sign up. Everything else follows from it.
+
+Tenants can read their app, messages and bills in English plus one of 20 languages, in any country: Hindi, Tamil, Telugu, Kannada, Malayalam, Marathi, Bengali, Gujarati, Punjabi, Odia, Assamese, Urdu, Spanish, Chinese, Filipino, Vietnamese, Arabic, French, Korean or Portuguese. Pick one in **Settings → Country & money**.
