@@ -28,4 +28,4 @@ description: "Quick answers for RentCloud: find a tenant, see who owes rent, rec
 
 Stuck? The back trail at the top of each page takes you back; every change is recorded, so nothing is lost by looking around.
 
-This guide is always available in the app under **Help · User guide**. The app is built and supported by ICM Software Co, Frisco, USA ([icmsoftwareco.com](https://icmsoftwareco.com)).
+This guide is always available in the app under **Help · User guide**.
