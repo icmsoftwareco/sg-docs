@@ -1,0 +1,16 @@
+/* Saravanaa Group colours: navy and gold (same as the RentCloud mark).
+   Starlight's own styles sit in a CSS layer, so these unlayered rules win: keep dark and light apart. */
+:root[data-theme='dark'] {
+	--sl-color-accent-low: #3a2c0c;
+	--sl-color-accent: #e9a529;
+	--sl-color-accent-high: #f6dca6;
+	--sl-color-black: #0a1a31;
+	--sl-color-gray-6: #0f2747;
+	--sl-color-gray-5: #1c3a63;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #fbecc9;
+	--sl-color-accent: #b7791f;
+	--sl-color-accent-high: #0f2747;
+}
+.site-title img { height: 2rem; width: auto; }

@@ -1,0 +1,48 @@
+---
+// Starlight's own footer (edit link, last updated, prev/next), then the Saravanaa Group brand band.
+import Default from '@astrojs/starlight/components/Footer.astro';
+const products = [
+	{ name: 'RentCloud', logo: '/logos/rentcloud.svg', href: 'https://rentcloud.saravanaagroup.com', what: 'Rentals' },
+	{ name: 'SpaceCloud', logo: '/logos/spacecloud.png', href: 'https://spacecloud.saravanaagroup.com', what: 'Event spaces' },
+	{ name: 'TaskCloud', logo: '/logos/taskcloud.png', href: 'https://taskcloud.saravanaagroup.com', what: 'Team tasks' },
+	{ name: 'PayCloud', logo: '/logos/paycloud.png', href: 'https://paycloud.saravanaagroup.com', what: 'Payments' },
+];
+const year = new Date().getFullYear();
+---
+<Default {...Astro.props}><slot /></Default>
+<footer class="brand not-content">
+	<div class="apps">
+		{products.map((p) => (
+			<a href={p.href} class="app">
+				<img src={p.logo} alt="" width="36" height="36" />
+				<span><b>{p.name}</b><small>{p.what}</small></span>
+			</a>
+		))}
+	</div>
+	<div class="line">
+		<span class="who"><img src="/logos/emblem.webp" alt="" width="22" height="22" /><span>A <b>Saravanaa Group</b> product · Built by ICM Software Co</span></span>
+		<nav>
+			<a href="/releases/">What's new</a>
+			<a href="/security/">Security</a>
+			<a href="mailto:info@saravanaagroup.com">Contact</a>
+		</nav>
+	</div>
+	<p class="copy">© {year} Saravanaa Group. All rights reserved.</p>
+</footer>
+<style>
+	.brand { margin-top: 3rem; padding-top: 1.5rem; border-top: 3px solid var(--sl-color-accent); font-size: var(--sl-text-sm); }
+	.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; }
+	.app { display: flex; align-items: center; gap: .6rem; padding: .6rem .75rem; border: 1px solid var(--sl-color-gray-5);
+		border-radius: .6rem; text-decoration: none; color: var(--sl-color-white); }
+	.app:hover { border-color: var(--sl-color-accent); }
+	.app img { border-radius: .5rem; background: #fff; object-fit: contain; }
+	.app span { display: flex; flex-direction: column; line-height: 1.2; }
+	.app small { color: var(--sl-color-gray-3); }
+	.line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem; margin-top: 1.25rem; color: var(--sl-color-gray-2); }
+	.who { display: inline-flex; align-items: center; gap: .5rem; }
+	.who b { color: var(--sl-color-accent); }
+	nav { display: flex; gap: 1.25rem; }
+	nav a { color: var(--sl-color-gray-2); text-decoration: none; }
+	nav a:hover { color: var(--sl-color-accent); }
+	.copy { margin-top: .75rem; color: var(--sl-color-gray-3); font-size: var(--sl-text-xs); }
+</style>

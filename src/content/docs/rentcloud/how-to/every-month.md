@@ -1,0 +1,18 @@
+---
+title: Every month
+sidebar:
+  order: 5
+---
+
+Invoices make themselves; your job is to send, collect and check.
+
+- **25th:** this month’s rent invoices are created for every let apartment and shop, due 1st–5th of next month (November’s rent on 25 Nov, due 5 Dec). If you collect rent at the start of the month instead, change it in Money → Billing & reminders (rent, maintenance, motor, parking, offers, GST for shops if set). They appear in WhatsApp to send.
+- **Reminders** for unpaid rent come up 3 days before the due date, on the due date, 3 days late, then every week until paid. A late fee is added each day after the due date; an admin can waive it on the invoice.
+- **Month end:** Reports → Collections (billed vs collected), Payments by tenant (who paid, who owes), Profit & loss. Every report has Print / PDF and Download CSV for your auditor.
+- **Renewals:** Rental agreements → Renewals lists agreements ending in the next 60 days. Mark each as renew or leaving; print the renewal letter if needed.
+- **Money held for tenants** (Reports) shows deposits, advance rent and tokens you hold — money you owe back, not income.
+- **Tenant portal (the tenant app):** on the tenant’s page, Tenant portal → Make login link → Send on WhatsApp. They tap Continue once and their phone stays signed in for 90 days (no password). They see rent due, pay by UPI, download receipts and their signed agreement, and tap **I’ve paid** with the UPI reference or a screenshot. Check those in Money → **To confirm**: Accept records the payment and sends the receipt; Reject (with a reason the tenant sees) if it is not in the bank. Lost phone or moved out: “Sign out everywhere”.
+- **Signing in to the tenant app:** the first time, the tenant opens the WhatsApp link and sets a **4-digit PIN**. After that they open **your web address /one** on any phone and sign in with their **mobile number + PIN**; a phone they use stays signed in. Forgot the PIN: send a new link, then they change it in **Me → Sign-in PIN**. After 5 wrong tries a number waits 15 minutes. **Home and shop on one mobile** (e.g. the person and their shop's business record): one PIN covers both, and the tenant app shows **Also on your mobile → Switch**.
+- **the tenant app** is the tenant app (the name comes from your property's short name in Business details: its first word + "One"; under the phone icon it shows just "Saravanaa"). It is an app on the tenant's phone. It has five tabs at the bottom: **Home** (rent due, notices from you, their open requests), **Pay** (pay by UPI, “I’ve paid”, bills, receipts, deposit), **Requests**, **My apt** (**My shop** for shop tenants: agreement with days left, signed copy, EB service no. and other facts from the apt's specs) and **Me** (their details, the phones they are signed in on, sign out). It follows the phone's light / dark mode. On first open it shows how to **Add to Home Screen**, so it opens full screen like an app.
+- **Tenant requests (repairs):** tenants tap **Report a problem**: kind (plumbing, electrical…), what is wrong, photos, how urgent, whether you may enter when they are out, best time. It appears in the bell and in Building → **Tenant requests**: **Start work** (they see “Being fixed”), then **Mark done…** with who did it and the cost (a bill is made when you pay). The tenant is then asked **Is it fixed?**: Yes with stars, or “Still a problem”, which opens it again. Every request also shows on the apt's Repairs tab.
+- **Building notices:** Building → **Notices** → pick a ready one (water off, power shutdown, cleaning, rent reminder) or write your own, set the days, **Post to the tenant app**. It shows on every tenant's Home while it runs; **Seen by** lists who has seen it. **Take down** ends it early.
