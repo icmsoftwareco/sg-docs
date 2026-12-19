@@ -10,6 +10,8 @@ Five steps. About 30 minutes. **Hall setup** ticks each one off as you go.
 
 **[Sign up free →](https://spacecloud.saravanaagroup.com/signup)**
 
+![SpaceCloud Home](../../../../assets/screens/spacecloud/1-home.png)
+
 ## 1. Your venue
 
 **Business profile.** Logo, address, phone and payment details. They appear on every quote and receipt.

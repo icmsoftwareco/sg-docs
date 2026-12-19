@@ -12,16 +12,28 @@ Three steps. About 10 minutes. Free.
 
 ## 1. Add your team
 
-**Team.** A name and login for each person, as Owner or Staff.
+**Team → Add a person.** A name, a login (an email or a simple username) and a password. Choose **Staff** or **Owner**.
+
+No email? Make them a **private link** instead. See [Private links](/taskcloud/how-to/private-links/).
+
+![Team: everyone, their login, and private links](../../../../assets/screens/taskcloud/6-team.png)
 
 ## 2. Add tasks
 
-**Add task.** What, who and when. Add a place and it opens directions on the phone.
+Tap **+**. What needs doing, who does it, when, and where. Add a phone number to call there.
+
+![New task](../../../../assets/screens/taskcloud/2-add-task.png)
 
 ## 3. Follow the day
 
-**Today** shows the next task, with one tap to **Start** and **Done**. **Report** shows what was done, late or missed.
+**Today** shows what is on now and what is next. Each person taps **Start**, then **Done**. Tap anywhere on a card to open it.
+
+![Today](../../../../assets/screens/taskcloud/1-today.png)
+
+**Schedule** shows the week hour by hour. **Report** shows what was done, late or missed.
+
+![Schedule: the week, hour by hour](../../../../assets/screens/taskcloud/4-schedule.png)
 
 :::tip
-On a phone, choose **Add to Home Screen**. TaskCloud then opens like an app and reminds people when a task is due.
+On a phone, choose **Add to Home Screen**. TaskCloud then opens like an app and tells people when they are given a task.
 :::

@@ -1,10 +1,17 @@
 ---
 title: Start and finish work on a phone
-description: "Start and finish work on a phone: a guide to TaskCloud, the Saravanaa Group app."
+description: "How staff use TaskCloud on a phone: see today's tasks, Start, Done, directions, calls and notes."
 sidebar:
-  order: 3
+  order: 2
 ---
 
-:::note[Being written]
-This page is a placeholder for the structure review. The content comes next.
-:::
+Each person sees only the tasks given to them.
+
+![Today on a phone](../../../../assets/screens/taskcloud/8-phone.png)
+
+- The dark bar at the top is the task on **Now**. Tap it to open it.
+- Tap **Start** when you begin and **Done** when you finish.
+- Open a task for **Directions**, **Call**, and **Add a note** (what you found, what is left).
+- **Turn on** notifications once, and the phone buzzes when you are given a task.
+
+To install it, open TaskCloud in the phone's browser and choose **Add to Home Screen**.
