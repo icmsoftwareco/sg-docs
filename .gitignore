@@ -19,3 +19,18 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+
+# Never stored in git: build output, test reports, logs, secrets, OS files
+node_modules/
+.next/
+dist/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
