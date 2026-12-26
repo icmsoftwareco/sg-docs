@@ -1,11 +1,11 @@
 ---
 title: Make a rental agreement in Tamil and English
-description: "Prepare, share and sign rental agreements with RentCloud: details from the tenant's Aadhaar, a draft the tenant reads on their phone, then print, sign and lock."
+description: "Prepare, share and sign rental agreements with SaravCloud Rent: details from the tenant's Aadhaar, a draft the tenant reads on their phone, then print, sign and lock."
 sidebar:
   order: 2
 ---
 
-A rental agreement protects both the owner and the tenant. RentCloud prepares it from details you already have,
+A rental agreement protects both the owner and the tenant. SaravCloud Rent prepares it from details you already have,
 lets the tenant read it on their phone before signing, and keeps the signed copy safe.
 
 ## From first call to signed agreement
@@ -17,7 +17,7 @@ lets the tenant read it on their phone before signing, and keeps the signed copy
    the **draft agreement fills itself in**.
 3. **Check the draft:** rent, deposit, dates, notice period, monthly charges and the names in Tamil.
 4. **Send it to the tenant:** they read it on their phone and can ask questions, which show on their page.
-5. **Deposit balance:** the tenant pays the deposit minus the token. RentCloud shows what is due and whether the
+5. **Deposit balance:** the tenant pays the deposit minus the token. SaravCloud Rent shows what is due and whether the
    amount matches.
 6. **Print, sign, upload:** print the agreement, both sides sign, and upload the signed copy. It is then **locked**, so
    nobody can change it by mistake.
@@ -37,7 +37,7 @@ lets the tenant read it on their phone before signing, and keeps the signed copy
 - **Move-out:** notice, walk-through and deposit settlement happen on the same agreement page.
 
 Rules for agreements (registration, stamp duty, notice) differ by state and change from time to time. Check them
-with a lawyer or your local registration office; RentCloud keeps the paperwork in order.
+with a lawyer or your local registration office; SaravCloud Rent keeps the paperwork in order.
 
 Step by step in the app: [A new tenant, first call to move-in](/rentcloud/how-to/new-tenant/) and
 [One rental agreement](/rentcloud/how-to/agreement/).

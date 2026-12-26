@@ -1,6 +1,6 @@
 ---
 title: Send a quote and get it accepted
-description: "Send a PayCloud quote by link, let the customer accept it online, and turn it into an invoice in one tap."
+description: "Send a SaravCloud Pay quote by link, let the customer accept it online, and turn it into an invoice in one tap."
 sidebar:
   order: 1
 ---

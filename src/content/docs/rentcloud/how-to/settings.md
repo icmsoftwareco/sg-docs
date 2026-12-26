@@ -1,6 +1,6 @@
 ---
 title: Settings
-description: "RentCloud settings for owners: users and access, delete or undo, audit report, scheduled jobs, WhatsApp and email."
+description: "SaravCloud Rent settings for owners: users and access, delete or undo, audit report, scheduled jobs, WhatsApp and email."
 sidebar:
   order: 7
 ---
@@ -13,4 +13,4 @@ sidebar:
 - **Audit report** (Reports → Audit): who signed in and what they changed, with deletions, waived late fees and access changes under “Needs a look”.
 - **Jobs:** is the 9 am run, backup and clean-up working.
 - **WhatsApp messages:** until WhatsApp Business is connected, messages are sent by hand from WhatsApp to send. The page has the setup steps and the message templates to create in Meta.
-- **Email:** switched on by your RentCloud provider; test it in Money → Billing & reminders → Send a test email.
+- **Email:** switched on by your SaravCloud Rent provider; test it in Money → Billing & reminders → Send a test email.

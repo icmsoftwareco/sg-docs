@@ -1,6 +1,6 @@
 ---
 title: Get started
-description: "Set up RentCloud in minutes: add your homes or apartments, your leases, and start collecting rent. Works in the United States and India."
+description: "Set up SaravCloud Rent in minutes: add your homes or apartments, your leases, and start collecting rent. Works in the United States and India."
 sidebar:
   order: 0
   badge: Start here
@@ -10,7 +10,7 @@ Five steps. About 20 minutes. Free to start.
 
 **[Sign up free →](https://rentcloud-app.saravanaagroup.com/signup)**
 
-![RentCloud Home: rent due, payments and every lease at a glance](../../../../assets/screens/rentcloud/1-home.png)
+![SaravCloud Rent Home: rent due, payments and every lease at a glance](../../../../assets/screens/rentcloud/1-home.png)
 
 ## 1. Add your homes
 
@@ -38,9 +38,9 @@ Five steps. About 20 minutes. Free to start.
 
 ## 5. Take it with you
 
-Open RentCloud on your phone and choose **Add to Home Screen**. Everything works the same.
+Open SaravCloud Rent on your phone and choose **Add to Home Screen**. Everything works the same.
 
-<img class="phone" src="/screens/rentcloud-phone.png" alt="RentCloud on a phone" />
+<img class="phone" src="/screens/rentcloud-phone.png" alt="SaravCloud Rent on a phone" />
 
 ## Works where you rent
 

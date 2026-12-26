@@ -1,6 +1,6 @@
 ---
 title: Quick answers
-description: "Quick answers for PayCloud: where to go for quotes, invoices, payments, reminders, plans, expenses, purchase orders and reports."
+description: "Quick answers for SaravCloud Pay: where to go for quotes, invoices, payments, reminders, plans, expenses, purchase orders and reports."
 sidebar:
   order: 2
 ---
@@ -22,6 +22,6 @@ sidebar:
 | Add a colleague | **Settings → Team** |
 | Put my logo on invoices | **Settings → Business** |
 
-**Can customers pay by card?** Not inside PayCloud yet. The pay page shows your bank details (and a UPI QR in India); the customer taps **I've already paid** and you record it.
+**Can customers pay by card?** Not inside SaravCloud Pay yet. The pay page shows your bank details (and a UPI QR in India); the customer taps **I've already paid** and you record it.
 
 **Is my data safe?** See [Security and trust](/security/).

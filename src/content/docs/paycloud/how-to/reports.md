@@ -1,6 +1,6 @@
 ---
 title: See your profit
-description: "PayCloud profit & loss: sales, expenses, profit and sales tax for any month, quarter or year, with CSV and PDF for your accountant."
+description: "SaravCloud Pay profit & loss: sales, expenses, profit and sales tax for any month, quarter or year, with CSV and PDF for your accountant."
 sidebar:
   order: 4
 ---

@@ -1,6 +1,6 @@
 ---
 title: Your first day
-description: "Your first day: a guide to SpaceCloud, the Saravanaa Group app."
+description: "Your first day: a guide to SaravCloud Space, the Saravanaa Group app."
 sidebar:
   order: 1
 ---

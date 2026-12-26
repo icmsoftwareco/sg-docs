@@ -1,6 +1,6 @@
 ---
 title: Bring in your current tenants
-description: "Move your current tenants into RentCloud: agreements, shops, WhatsApp numbers, what they owe today, and importing from Wave."
+description: "Move your current tenants into SaravCloud Rent: agreements, shops, WhatsApp numbers, what they owe today, and importing from Wave."
 sidebar:
   order: 3
 ---

@@ -1,6 +1,6 @@
 ---
 title: Sign-in codes (two-factor)
-description: "Turn on sign-in codes (two-factor) in RentCloud: a 6-digit code by SMS, trusted phones, backup codes, and requiring codes for everyone."
+description: "Turn on sign-in codes (two-factor) in SaravCloud Rent: a 6-digit code by SMS, trusted phones, backup codes, and requiring codes for everyone."
 sidebar:
   order: 9
 ---

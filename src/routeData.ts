@@ -1,7 +1,7 @@
-// Search-friendly page titles: "Your daily routine – RentCloud Help | Saravanaa Group" instead of "… | Help Centre".
+// Search-friendly page titles: "Your daily routine – SaravCloud Rent Help | Saravanaa Group" instead of "… | Help Centre".
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 
-const PRODUCTS: Record<string, string> = { rentcloud: 'RentCloud', spacecloud: 'SpaceCloud', taskcloud: 'TaskCloud', paycloud: 'PayCloud' };
+const PRODUCTS: Record<string, string> = { rentcloud: 'SaravCloud Rent', spacecloud: 'SaravCloud Space', taskcloud: 'TaskCloud', paycloud: 'SaravCloud Pay' };
 
 export const onRequest = defineRouteMiddleware((context) => {
 	const route = context.locals.starlightRoute;
@@ -9,7 +9,7 @@ export const onRequest = defineRouteMiddleware((context) => {
 	const product = PRODUCTS[parts[0]];
 	const page = route.entry.data.title;
 	let title: string;
-	if (route.id === '' || route.id === 'ta') title = 'Saravanaa Group Help Centre: RentCloud, SpaceCloud, TaskCloud, PayCloud';
+	if (route.id === '' || route.id === 'ta') title = 'Saravanaa Group Help Centre: SaravCloud Rent, SaravCloud Space, TaskCloud, SaravCloud Pay';
 	else if (product && parts.length === 1) title = `${product} Help: guides and answers | Saravanaa Group`;
 	else if (product) title = `${page} – ${product} Help | Saravanaa Group`;
 	else title = `${page} | Saravanaa Group Help Centre`;

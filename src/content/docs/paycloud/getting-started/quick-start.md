@@ -1,6 +1,6 @@
 ---
 title: Get started
-description: "Set up PayCloud in five steps: your business, a deal, a quote, an invoice, and the money coming in. Works in the United States and India."
+description: "Set up SaravCloud Pay in five steps: your business, a deal, a quote, an invoice, and the money coming in. Works in the United States and India."
 sidebar:
   order: 0
   badge: Start here
@@ -10,7 +10,7 @@ Five steps. About 15 minutes. Free to start.
 
 **[Sign up free →](https://paycloud.saravanaagroup.com/signup)**
 
-![PayCloud Home: what to collect, what is late, what came in](../../../../assets/screens/paycloud/1-home.png)
+![SaravCloud Pay Home: what to collect, what is late, what came in](../../../../assets/screens/paycloud/1-home.png)
 
 ## 1. Add your business
 
@@ -38,7 +38,7 @@ On an accepted quote, tap **Make invoice**. Or **New → Invoice** from scratch.
 
 ## 5. Record the money
 
-When the money arrives, open the invoice and tap **Record payment**. Paste the bank's text message and PayCloud fills in the amount and reference. A receipt number is added for you.
+When the money arrives, open the invoice and tap **Record payment**. Paste the bank's text message and SaravCloud Pay fills in the amount and reference. A receipt number is added for you.
 
 Reminders go out on their own: 3 days before the due date, on the day, then 7, 14 and 30 days late.
 

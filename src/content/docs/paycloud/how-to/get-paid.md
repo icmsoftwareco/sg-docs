@@ -1,6 +1,6 @@
 ---
 title: Invoice and get paid
-description: "Send PayCloud invoices with a pay link, record payments, part payments and receipts, and let reminders chase late invoices."
+description: "Send SaravCloud Pay invoices with a pay link, record payments, part payments and receipts, and let reminders chase late invoices."
 sidebar:
   order: 2
 ---
@@ -23,7 +23,7 @@ Open the invoice and tap **Record payment**. Enter the amount, date and how it w
 
 ## Reminders
 
-PayCloud reminds the customer 3 days before the due date, on the day, and 7, 14 and 30 days late. Tap **Remind** to send one now.
+SaravCloud Pay reminds the customer 3 days before the due date, on the day, and 7, 14 and 30 days late. Tap **Remind** to send one now.
 
 ## Monthly billing
 

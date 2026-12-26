@@ -1,6 +1,6 @@
 # sg-docs: Help Centre
 
-The public help site for every Saravanaa Group app (RentCloud, SpaceCloud, TaskCloud, PayCloud):
+The public help site for every Saravanaa Group app (SaravCloud Rent, SaravCloud Space, TaskCloud, SaravCloud Pay):
 guides, quick answers, release notes and a security summary. Live at **https://docs.saravanaagroup.com**.
 
 Built with [Astro Starlight](https://starlight.astro.build). Every push to `main` publishes the site (about 2 minutes).
@@ -57,7 +57,7 @@ Already done for every page, nothing to remember:
   one for every new page: one sentence, under 160 characters, naming the product and what the page helps with.
 - **Sitemap** (`/sitemap-index.xml`) and `robots.txt` are made by the build.
 - **Share picture:** `public/og.png` (1200×630) shows when a link is pasted into WhatsApp, LinkedIn or Facebook.
-- **Structured data:** Saravanaa Group as the organisation, and RentCloud, SpaceCloud, TaskCloud and PayCloud as its
+- **Structured data:** Saravanaa Group as the organisation, and SaravCloud Rent, SaravCloud Space, TaskCloud and SaravCloud Pay as its
   apps, so Google can connect the names.
 - **Tamil:** a Tamil page that is still the English text tells Google to use the English page, so nothing counts as
   a copy. Once translated, it is listed in its own right.

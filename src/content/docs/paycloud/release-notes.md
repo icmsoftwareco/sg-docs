@@ -1,11 +1,11 @@
 ---
 title: Release notes
-description: "PayCloud release notes, newest first."
+description: "SaravCloud Pay release notes, newest first."
 sidebar:
   order: 99
 ---
 
-Every release of PayCloud, newest first. Versions follow [Semantic Versioning](https://semver.org): **MAJOR.MINOR.PATCH**.
+Every release of SaravCloud Pay, newest first. Versions follow [Semantic Versioning](https://semver.org): **MAJOR.MINOR.PATCH**.
 
 - **MAJOR** (2.0.0): a change people must act on (a screen removed, data moved, a setting renamed).
 - **MINOR** (1.1.0): something new (a screen, a report, a setting) — nothing breaks.
@@ -19,4 +19,4 @@ The first numbered release: everything built so far is version 1.0.0.
 
 - Security: checked for known weaknesses in the software the app uses; none found.
 - One layout and one form style for every business.
-- Every upload takes a dropped or pasted file; every exported PDF carries the letterhead and “Powered by PayCloud”.
+- Every upload takes a dropped or pasted file; every exported PDF carries the letterhead and “Powered by SaravCloud Pay”.

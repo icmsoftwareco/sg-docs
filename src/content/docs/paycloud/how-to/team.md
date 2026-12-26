@@ -1,6 +1,6 @@
 ---
 title: Add your team
-description: "Invite people to PayCloud as Admin, Sales, Accounts or View only, and set monthly sales targets."
+description: "Invite people to SaravCloud Pay as Admin, Sales, Accounts or View only, and set monthly sales targets."
 sidebar:
   order: 5
 ---

@@ -9,7 +9,7 @@ A short public summary. Customers can ask for the full quality, security and non
 - **Sign-in:** passwords are stored scrambled (hashed), never as text. Owners can require a 6-digit sign-in code for
   everyone.
 - **Who can do what:** three roles (Super user, Business owner, Employee). Only the super user can delete.
-- **Changes are recorded:** in RentCloud and SpaceCloud, the audit report shows who changed what, and when.
+- **Changes are recorded:** in SaravCloud Rent and SaravCloud Space, the audit report shows who changed what, and when.
 - **Up to date:** every release is checked for known weaknesses in the software it uses before it goes live.
 - **Backups:** the database is backed up every day.
 - **Found a problem?** Write to info@saravanaagroup.com.

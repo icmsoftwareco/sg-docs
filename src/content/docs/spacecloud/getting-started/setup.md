@@ -1,6 +1,6 @@
 ---
 title: Get started
-description: "Set up SpaceCloud for your hall or event venue in five steps: your venue, spaces and prices, rules, your team, then your first booking."
+description: "Set up SaravCloud Space for your hall or event venue in five steps: your venue, spaces and prices, rules, your team, then your first booking."
 sidebar:
   order: 0
   badge: Start here
@@ -10,7 +10,7 @@ Five steps. About 30 minutes. **Hall setup** ticks each one off as you go.
 
 **[Sign up free →](https://spacecloud.saravanaagroup.com/signup)**
 
-![SpaceCloud Home](../../../../assets/screens/spacecloud/1-home.png)
+![SaravCloud Space Home](../../../../assets/screens/spacecloud/1-home.png)
 
 ## 1. Your venue
 

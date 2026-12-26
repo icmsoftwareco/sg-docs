@@ -1,6 +1,6 @@
 ---
 title: Record a payment (paste the bank SMS)
-description: "Record a payment (paste the bank SMS): a guide to SpaceCloud, the Saravanaa Group app."
+description: "Record a payment (paste the bank SMS): a guide to SaravCloud Space, the Saravanaa Group app."
 sidebar:
   order: 4
 ---

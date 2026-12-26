@@ -1,6 +1,6 @@
 ---
 title: Expenses and purchase orders
-description: "Log PayCloud expenses with receipts, and raise purchase orders that need approval before they go to the supplier."
+description: "Log SaravCloud Pay expenses with receipts, and raise purchase orders that need approval before they go to the supplier."
 sidebar:
   order: 3
 ---
