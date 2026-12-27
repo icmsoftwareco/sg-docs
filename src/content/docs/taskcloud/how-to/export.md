@@ -1,6 +1,6 @@
 ---
 title: Export tasks to PDF or Excel
-description: "Export TaskCloud tasks for a day, week or month as a PDF to print or a spreadsheet for Excel."
+description: "Export SaravCloud Tasks tasks for a day, week or month as a PDF to print or a spreadsheet for Excel."
 sidebar:
   order: 4
 ---

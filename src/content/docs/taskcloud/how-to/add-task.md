@@ -1,6 +1,6 @@
 ---
 title: Add and track a task
-description: "Add a TaskCloud task with a time, place and people, then follow it from To do to Done."
+description: "Add a SaravCloud Tasks task with a time, place and people, then follow it from To do to Done."
 sidebar:
   order: 1
 ---

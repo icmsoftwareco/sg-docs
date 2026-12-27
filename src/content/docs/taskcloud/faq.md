@@ -1,6 +1,6 @@
 ---
 title: Quick answers
-description: "Quick answers for TaskCloud: where to go to add people, add tasks, follow the day, make private links and export."
+description: "Quick answers for SaravCloud Tasks: where to go to add people, add tasks, follow the day, make private links and export."
 sidebar:
   order: 4
 ---
@@ -17,6 +17,6 @@ sidebar:
 | Find an old task | **All tasks**, then search |
 | Get a buzz for new tasks | **Today → Turn on** notifications |
 
-**Is TaskCloud free?** Yes, for every team.
+**Is SaravCloud Tasks free?** Yes, for every team.
 
 **Can staff see each other's tasks?** No. Staff see the tasks given to them, and can add their own. Owners see everything.

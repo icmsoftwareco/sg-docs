@@ -1,6 +1,6 @@
 ---
 title: Private links (no password)
-description: "Give a TaskCloud staff member a private link that opens their tasks on the phone with no password. Switch it off any time."
+description: "Give a SaravCloud Tasks staff member a private link that opens their tasks on the phone with no password. Switch it off any time."
 sidebar:
   order: 3
 ---

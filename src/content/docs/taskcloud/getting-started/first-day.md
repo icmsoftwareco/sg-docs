@@ -1,6 +1,6 @@
 ---
 title: Get started
-description: "Start with TaskCloud in three steps: sign up free, add your team, add tasks. Then follow the day on your phone."
+description: "Start with SaravCloud Tasks in three steps: sign up free, add your team, add tasks. Then follow the day on your phone."
 sidebar:
   order: 0
   badge: Start here
@@ -35,5 +35,5 @@ Tap **+**. What needs doing, who does it, when, and where. Add a phone number to
 ![Schedule: the week, hour by hour](../../../../assets/screens/taskcloud/4-schedule.png)
 
 :::tip
-On a phone, choose **Add to Home Screen**. TaskCloud then opens like an app and tells people when they are given a task.
+On a phone, choose **Add to Home Screen**. SaravCloud Tasks then opens like an app and tells people when they are given a task.
 :::

@@ -26,7 +26,7 @@ export default defineConfig({
 			customCss: ['./src/styles/brand.css'],
 			components: { Footer: './src/components/Footer.astro' },
 			routeMiddleware: './src/routeData.ts',
-			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, TaskCloud and SaravCloud Pay by Saravanaa Group.',
+			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks and SaravCloud Pay by Saravanaa Group.',
 			head: [
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravanaagroup.com/og.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
@@ -57,7 +57,7 @@ export default defineConfig({
 							...[
 								['SaravCloud Rent', 'https://rentcloud.saravanaagroup.com', 'Rental management for apartments and shops'],
 								['SaravCloud Space', 'https://spacecloud.saravanaagroup.com', 'Bookings for wedding halls and event venues'],
-								['TaskCloud', 'https://taskcloud.saravanaagroup.com', 'Free task app for field teams'],
+								['SaravCloud Tasks', 'https://taskcloud.saravanaagroup.com', 'Free task app for field teams'],
 								['SaravCloud Pay', 'https://paycloud.saravanaagroup.com', 'Payments for businesses'],
 							].map(([name, url, description]) => ({
 								'@type': 'SoftwareApplication',
@@ -81,7 +81,7 @@ export default defineConfig({
 			sidebar: [
 				product('SaravCloud Rent', 'rentcloud'),
 				product('SaravCloud Space', 'spacecloud'),
-				product('TaskCloud', 'taskcloud'),
+				product('SaravCloud Tasks', 'taskcloud'),
 				product('SaravCloud Pay', 'paycloud'),
 				{
 					label: 'SaravCloud Gate',
