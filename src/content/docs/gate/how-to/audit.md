@@ -2,7 +2,7 @@
 title: Audit logs and events
 description: See who signed in and what changed in SaravCloud Gate, and get told when it happens.
 sidebar:
-  order: 4
+  order: 6
 ---
 
 Gate writes down every sign-in and every change.

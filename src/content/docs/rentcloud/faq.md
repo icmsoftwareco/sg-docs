@@ -3,6 +3,7 @@ title: Quick answers
 description: "Quick answers for SaravCloud Rent: find a tenant, see who owes rent, record a payment, cancel an invoice, pay a vendor and more."
 ---
 
+- **Why was I signed out?** For safety, every app signs you out after 30 minutes with nothing done, and after 12 hours at most. A **Still there?** box warns you 2 minutes before. Tap **Sign back in** to return to the same page, with what you were typing put back.
 - **Is the latest update live?** Help (top of this page) or the bottom of the expanded menu shows **Version** (the change’s short code), when it was built and the latest change. A new version appears there a few minutes after an update is pushed.
 - **Delete a tenant (super user):** Tenants → the bin icon on their row (or Delete on their page). Only for tenants with no agreement and no invoices; their photo, Aadhaar copies and the tenant app login go too, a linked prospect stays.
 

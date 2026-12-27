@@ -5,6 +5,8 @@ sidebar:
   order: 2
 ---
 
+- **Why was I signed out?** For safety, every app signs you out after 30 minutes with nothing done, and after 12 hours at most. A **Still there?** box warns you 2 minutes before. Tap **Sign back in** to return to the same page, with what you were typing put back.
+
 | I want to… | Go to |
 |---|---|
 | Add someone who might buy | **New → Lead** |

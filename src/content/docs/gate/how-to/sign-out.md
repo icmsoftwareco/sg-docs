@@ -18,6 +18,8 @@ A session ends when someone:
 - is turned off by an admin, or
 - is signed out from **Sessions** in the Gate dashboard.
 
+Apps also sign people out after a quiet spell. See [Session time limits](/gate/how-to/time-limits/).
+
 ## Add sign-out to your app
 
 Send people to Gate's sign-out address with their last ID token:
