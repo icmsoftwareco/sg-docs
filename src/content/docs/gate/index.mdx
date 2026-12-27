@@ -1,0 +1,36 @@
+---
+title: SaravCloud Gate
+description: "SaravCloud Gate: enterprise SSO and access control. One sign-in for every app, 2-step codes, roles, sessions and audit logs, on standard OpenID Connect."
+template: splash
+sidebar:
+  label: Overview
+  order: 0
+---
+
+import Start from '../../../components/Start.astro';
+import Apps from '../../../components/Apps.astro';
+
+<Start
+	mark="/logos/marks/gate-mark.webp"
+	title="SaravCloud Gate"
+	text="Enterprise SSO and access control. People sign in once and every SaravCloud app knows them. Built on standard OpenID Connect."
+	start={{ text: 'Quick start', href: '/gate/getting-started/quick-start/' }}
+	alt={{ text: 'How sign-in works', href: '/gate/getting-started/how-it-works/' }}
+	tiles={[
+		{ icon: 'door', title: 'Hosted sign-in', text: 'A ready sign-in page. Nothing to build.', href: '/gate/getting-started/quick-start/' },
+		{ icon: 'key', title: '2-step and backup codes', text: 'Ask for a second step on staff apps.', href: '/gate/how-to/two-step/' },
+		{ icon: 'users', title: 'Roles', text: 'Owner or member in a company; admin, member or viewer in an app.', href: '/gate/how-to/roles/' },
+		{ icon: 'clock', title: 'Sessions and sign-out', text: 'Sign out once, out of every app within a minute.', href: '/gate/how-to/sign-out/' },
+		{ icon: 'list', title: 'Audit logs', text: 'Who signed in, from where, and what changed.', href: '/gate/how-to/audit/' },
+		{ icon: 'bolt', title: 'Events and webhooks', text: 'Hear the moment someone signs out or a company changes.', href: '/gate/how-to/audit/#events' },
+	]}
+/>
+
+<Apps
+	heading="Coming to Gate"
+	apps={[
+		{ name: 'Company SSO', mark: '/logos/marks/gate-mark.webp', text: "Let a customer's staff sign in with their own company account.", href: '/gate/', soon: true },
+		{ name: 'Directory sync', mark: '/logos/marks/gate-mark.webp', text: 'Add and remove people as their company does.', href: '/gate/', soon: true },
+		{ name: 'Passkeys', mark: '/logos/marks/gate-mark.webp', text: 'Sign in with a fingerprint or face. No password.', href: '/gate/', soon: true },
+	]}
+/>

@@ -1,26 +1,110 @@
-/* Saravanaa Group colours: navy and gold (same as the RentCloud mark).
-   Starlight's own styles sit in a CSS layer, so these unlayered rules win: keep dark and light apart. */
+/* SaravCloud Docs look: black and orange (the bull logo), easy to read. Starlight's own styles sit in a CSS layer,
+   so these unlayered rules win: keep dark and light apart. Fonts stay as they are; only colours and sizes change. */
 :root[data-theme='dark'] {
-	--sl-color-accent-low: #3a2c0c;
-	--sl-color-accent: #e9a529;
-	--sl-color-accent-high: #f6dca6;
-	--sl-color-black: #0a1a31;
-	--sl-color-gray-6: #0f2747;
-	--sl-color-gray-5: #1c3a63;
+	--sl-color-accent-low: #3a1d06;
+	--sl-color-accent: #ff8a2a;
+	--sl-color-accent-high: #ffd2a8;
+	--sl-color-white: #f5f5f4;
+	--sl-color-gray-1: #e7e5e4;
+	--sl-color-gray-2: #c9c6c3;
+	--sl-color-gray-3: #9a9692;
+	--sl-color-gray-4: #5f5b57;
+	--sl-color-gray-5: #2b2926;
+	--sl-color-gray-6: #171615;
+	--sl-color-black: #0c0b0b;
+	--sc-card: #141312;
+	--sc-line: rgb(255 255 255 / 0.09);
+	--sc-edge: rgb(255 255 255 / 0.16);
+	--sc-glow: rgb(255 138 42 / 0.16);
+	--sc-text: #c9c6c3;
 }
 :root[data-theme='light'] {
-	--sl-color-accent-low: #fbecc9;
-	--sl-color-accent: #b7791f;
-	--sl-color-accent-high: #0f2747;
+	--sl-color-accent-low: #ffe6cf;
+	--sl-color-accent: #b84a00;
+	--sl-color-accent-high: #5c2500;
+	--sc-card: #ffffff;
+	--sc-line: rgb(0 0 0 / 0.08);
+	--sc-edge: rgb(0 0 0 / 0.12);
+	--sc-glow: rgb(240 108 0 / 0.1);
+	--sc-text: #3a3735;
 }
-.site-title img { height: 2rem; width: auto; }
+
+/* ── readability: a bit larger, airy lines, a comfortable line length ── */
+:root { --sl-content-width: 46rem; }
+.sl-markdown-content { font-size: 1.0625rem; line-height: 1.75; }
+.sl-markdown-content :is(p, li) { color: var(--sc-text); }
+.sl-markdown-content :is(h2, h3) { letter-spacing: -0.01em; scroll-margin-top: 5rem; }
+.sl-markdown-content h2 { margin-top: 2.6rem; }
+.sl-markdown-content a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.sl-markdown-content code:not(pre code) { padding: 0.12em 0.4em; border-radius: 6px; background: var(--sl-color-accent-low); color: var(--sl-color-accent-high); font-size: 0.88em; }
+.sl-markdown-content .expressive-code { margin-block: 1.4rem; }
+
+/* ── page frame: a warm glow at the top, a glassy header ── */
+body { background: radial-gradient(900px 420px at 12% -6%, var(--sc-glow), transparent 70%) fixed, var(--sl-color-black); }
+:root[data-theme='light'] body { background: radial-gradient(900px 420px at 12% -6%, var(--sc-glow), transparent 70%) fixed, #faf9f7; }
+header.header { background: rgb(12 11 11 / 0.78); backdrop-filter: blur(14px) saturate(1.4); border-bottom: 1px solid var(--sc-line); }
+:root[data-theme='light'] header.header { background: rgb(250 249 247 / 0.85); }
+.site-title img { height: 2.1rem; width: auto; }
+site-search button[data-open-modal] { border-radius: 10px; border: 1px solid var(--sc-line); }
+
+/* ── left menu: quiet, an orange bar on the page you're on ── */
+.sidebar-pane { background: transparent; border-inline-end: 1px solid var(--sc-line); }
+nav.sidebar a { border-radius: 8px; }
+nav.sidebar a[aria-current='page'] { position: relative; background: linear-gradient(90deg, var(--sl-color-accent-low), transparent 95%); color: var(--sl-color-white); font-weight: 600; }
+nav.sidebar a[aria-current='page']::before { content: ''; position: absolute; inset-inline-start: 0; top: 0.35rem; bottom: 0.35rem; width: 3px; border-radius: 3px; background: var(--sl-color-accent); }
+
+/* ── cards: lit from above, lift a little on hover ── */
+.sl-link-card, .sl-markdown-content .card {
+	background: linear-gradient(var(--sc-card), var(--sc-card)) padding-box, linear-gradient(180deg, var(--sc-edge), var(--sc-line)) border-box;
+	border: 1px solid transparent !important; border-radius: 16px !important; transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.sl-link-card:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -18px rgb(0 0 0 / 0.5); }
 
 /* Screenshots: rounded, a hairline edge and a soft shadow, so the app reads as a picture of a screen */
-.sl-markdown-content img[src*="/_astro/"], .sl-markdown-content img.shot {
-  border-radius: 14px;
-  border: 1px solid color-mix(in srgb, var(--sl-color-gray-5) 60%, transparent);
-  box-shadow: 0 12px 32px -12px rgb(15 39 71 / 0.25);
-}
+.sl-markdown-content img[src*="/_astro/"], .sl-markdown-content img.shot { border-radius: 14px; border: 1px solid var(--sc-line); box-shadow: 0 12px 32px -12px rgb(0 0 0 / 0.35); }
 .sl-markdown-content img.phone { display: block; margin-inline: auto; width: 280px; border-radius: 28px; }
-/* Steps: a short line under each heading, then the picture */
-.sl-markdown-content h2 + p { font-size: 1.05rem; }
+.sl-markdown-content h2 + p { font-size: 1.08rem; }
+
+/* ── home and product start pages (src/components/Start.astro) ── */
+.sc-help { display: flex; align-items: center; gap: 0.7rem; padding: 0.9rem 1.15rem; border-radius: 14px; background: var(--sl-color-accent-low); color: var(--sl-color-accent-high); font-size: 0.98rem; margin: 0 0 2.2rem; }
+.sc-help a { color: inherit; font-weight: 650; }
+.sc-help svg { flex: none; width: 20px; height: 20px; }
+.sc-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 2.6rem; align-items: start; }
+.sc-hero .sc-mark { width: 64px; height: 64px; object-fit: contain; }
+.sc-hero h1 { font-size: 2rem; line-height: 1.2; margin: 1rem 0 0.5rem; color: var(--sl-color-white); }
+.sc-hero p { color: var(--sc-text); font-size: 1.06rem; line-height: 1.6; margin: 0 0 1.3rem; }
+.sc-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.15rem; border-radius: 10px; background: linear-gradient(180deg, #ff8a2a, #f06c00 60%, #e45400); color: #fff !important; font-weight: 650; text-decoration: none !important; box-shadow: 0 10px 24px -10px rgb(240 108 0 / 0.8); }
+.sc-btn:hover { filter: brightness(1.06); }
+.sc-alt { display: block; margin-top: 0.9rem; font-size: 0.95rem; }
+.sc-h2 { font-size: 1.2rem; font-weight: 650; margin: 0 0 1rem; color: var(--sl-color-white); }
+.sc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; }
+.sc-tile { display: flex; flex-direction: column; gap: 0.3rem; padding: 1.2rem; border-radius: 16px; text-decoration: none !important; color: inherit;
+	background: linear-gradient(var(--sc-card), var(--sc-card)) padding-box, linear-gradient(180deg, var(--sc-edge), var(--sc-line)) border-box;
+	border: 1px solid transparent; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+.sc-tile:hover { transform: translateY(-2px); box-shadow: 0 16px 36px -18px rgb(0 0 0 / 0.5); }
+.sc-tile .sc-ic { width: 26px; height: 26px; color: var(--sl-color-accent); margin-bottom: 0.55rem; }
+.sc-tile b { color: var(--sl-color-white); font-size: 1.02rem; }
+.sc-tile span { color: var(--sl-color-gray-3); font-size: 0.95rem; line-height: 1.5; }
+:root[data-theme='light'] .sc-tile span { color: #5c5753; }
+.sc-tile img { width: 48px; height: 48px; object-fit: contain; margin-bottom: 0.7rem; }
+.sc-tile em { font-style: normal; font-size: 0.72rem; font-weight: 650; margin-left: 0.4rem; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--sc-line); color: var(--sl-color-gray-3); }
+.sc-more { margin-top: 3.2rem; }
+@media (max-width: 64rem) { .sc-top { grid-template-columns: minmax(0, 1fr); gap: 2rem; } }
+@media (max-width: 50rem) { .sc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 34rem) { .sc-grid { grid-template-columns: minmax(0, 1fr); gap: 0.7rem; } .sc-hero h1 { font-size: 1.65rem; } .sc-tile { padding: 1rem; } }
+/* start pages draw their own title: hide Starlight's title band there */
+main:has(.sc-hero) .content-panel:has(> .sl-container > h1#_top) { display: none; }
+.sc-help .sc-ic { width: 20px; height: 20px; flex: none; margin: 0; color: currentColor; }
+.sc-help span { min-width: 0; overflow-wrap: anywhere; }
+.sc-alt { color: var(--sl-color-accent); }
+/* phone: tiles become app-style rows, icon on the left */
+@media (max-width: 34rem) {
+	.sc-tile { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 0.9rem; row-gap: 0.1rem; align-items: center; padding: 0.85rem 1rem; border-radius: 14px; }
+	.sc-tile > :is(.sc-ic, img) { grid-row: span 2; margin: 0; }
+	.sc-tile > .sc-ic { width: 24px; height: 24px; justify-self: center; }
+	.sc-tile > img { width: 40px; height: 40px; }
+	.sc-tile span { font-size: 0.9rem; }
+	.sc-help { align-items: flex-start; font-size: 0.93rem; }
+	.sc-hero .sc-mark { width: 52px; height: 52px; }
+	.sc-hero h1 { margin-top: 0.7rem; }
+}

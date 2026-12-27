@@ -1,0 +1,17 @@
+---
+// "More apps" cards under a start page: each app's mark, name and one line.
+type App = { name: string; mark: string; text: string; href: string; soon?: boolean };
+const { heading = 'Apps', apps } = Astro.props as { heading?: string; apps: App[] };
+---
+<section class="sc-more not-content">
+	<h2 class="sc-h2">{heading}</h2>
+	<div class="sc-grid">
+		{apps.map((a) => (
+			<a class="sc-tile" href={a.href}>
+				<img src={a.mark} alt="" width="48" height="48" />
+				<b>{a.name}{a.soon && <em>Soon</em>}</b>
+				<span>{a.text}</span>
+			</a>
+		))}
+	</div>
+</section>

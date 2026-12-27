@@ -1,0 +1,21 @@
+---
+// Small line icons for the start pages (24px grid, current colour).
+const P: Record<string, string> = {
+	door: 'M14 3h5v18h-5M10 17l5-5-5-5M15 12H3',
+	shield: 'M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3zM9 12l2 2 4-4',
+	key: 'M15 7a4 4 0 1 1-3.9 4.9L4 19v2h3v-2h2v-2h2l1.1-1.1A4 4 0 0 1 15 7z',
+	users: 'M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM21 19v-1a4 4 0 0 0-3-3.9M16 4.1a3 3 0 0 1 0 5.8',
+	radar: 'M12 12l6-6M12 21a9 9 0 1 1 9-9M12 17a5 5 0 1 1 5-5',
+	clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
+	list: 'M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01',
+	bolt: 'M13 2L4 14h7l-1 8 9-12h-7l1-8z',
+	code: 'M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14',
+	book: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5zM4 19a2 2 0 0 1 2-2h13',
+	chat: 'M4 5h16v11H9l-5 4V5z',
+	phone: 'M7 3h10v18H7zM11 18h2',
+	start: 'M5 3l14 9-14 9V3z',
+	sparkle: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z',
+};
+const { name } = Astro.props as { name: string };
+---
+<svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={P[name] ?? P.book} /></svg>

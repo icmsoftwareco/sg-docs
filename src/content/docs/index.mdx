@@ -1,34 +1,36 @@
 ---
 title: Help Centre
-description: "Saravanaa Group Help Centre: get started with SaravCloud Rent, SaravCloud Space, TaskCloud and SaravCloud Pay. Short guides with pictures, quick answers and release notes."
+description: "SaravCloud Help Centre: get started with SaravCloud Rent, Space, Pay, TaskCloud and Gate. Short guides with pictures, quick answers and release notes."
 template: splash
-hero:
-  tagline: Set up in minutes. Answers in seconds.
-  actions:
-    - text: Get started with SaravCloud Rent
-      link: /rentcloud/getting-started/quick-start/
-      icon: right-arrow
-    - text: What's new
-      link: /releases/
-      variant: minimal
 ---
 
-import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Start from '../../components/Start.astro';
+import Apps from '../../components/Apps.astro';
 
-<CardGrid>
-  <LinkCard title="SaravCloud Rent" description="Rent, leases and tenants. For homes, apartments and shops." href="/rentcloud/" />
-  <LinkCard title="SaravCloud Space" description="Bookings for halls and event venues." href="/spacecloud/" />
-  <LinkCard title="TaskCloud" description="Your team's tasks for the day. Free." href="/taskcloud/" />
-  <LinkCard title="SaravCloud Pay" description="Quotes, invoices and getting paid." href="/paycloud/" />
-</CardGrid>
+<Start
+	mark="/logos/marks/saravcloud.png"
+	title="SaravCloud Help"
+	text="Short guides with pictures. Set up in minutes, answers in seconds."
+	start={{ text: 'Get started with SaravCloud Rent', href: '/rentcloud/getting-started/quick-start/' }}
+	alt={{ text: "What's new this month", href: '/releases/' }}
+	heading="Popular"
+	tiles={[
+		{ icon: 'users', title: 'Add a tenant', text: 'Lease, deposit and first rent in one go.', href: '/rentcloud/how-to/new-tenant/' },
+		{ icon: 'list', title: 'Take a booking', text: 'Date, hall, advance. Done in a minute.', href: '/spacecloud/how-to/new-booking/' },
+		{ icon: 'bolt', title: 'Get paid', text: 'Send an invoice, record the payment.', href: '/paycloud/how-to/get-paid/' },
+		{ icon: 'clock', title: 'Your daily routine', text: 'What to check each morning, in 5 minutes.', href: '/rentcloud/how-to/daily-routine/' },
+		{ icon: 'phone', title: 'Tasks on the phone', text: "Your team's day, one tap at a time.", href: '/taskcloud/how-to/on-the-phone/' },
+		{ icon: 'key', title: 'Sign-in codes', text: '2-step sign-in and backup codes.', href: '/rentcloud/how-to/sign-in-codes/' },
+	]}
+/>
 
-## Get started
-
-- [SaravCloud Rent in 5 steps](/rentcloud/getting-started/quick-start/)
-- [SaravCloud Space in 5 steps](/spacecloud/getting-started/setup/)
-- [TaskCloud in 3 steps](/taskcloud/getting-started/first-day/)
-- [SaravCloud Pay in 5 steps](/paycloud/getting-started/quick-start/)
-
-## Need help?
-
-Tap **Help** in any app, or write to info@saravanaagroup.com.
+<Apps
+	apps={[
+		{ name: 'SaravCloud Rent', mark: '/logos/marks/rent-mark.webp', text: 'Rent, leases and tenants. For homes, apartments and shops.', href: '/rentcloud/' },
+		{ name: 'SaravCloud Space', mark: '/logos/marks/space-mark.webp', text: 'Bookings for halls and event venues.', href: '/spacecloud/' },
+		{ name: 'SaravCloud Pay', mark: '/logos/marks/pay-mark.webp', text: 'Quotes, invoices and getting paid.', href: '/paycloud/' },
+		{ name: 'TaskCloud', mark: '/logos/taskcloud.png', text: "Your team's tasks for the day. Free.", href: '/taskcloud/' },
+		{ name: 'SaravCloud Gate', mark: '/logos/marks/gate-mark.webp', text: 'One sign-in for every app. For developers.', href: '/gate/' },
+		{ name: 'Security and trust', mark: '/logos/marks/saravcloud.png', text: 'How we keep your data safe.', href: '/security/' },
+	]}
+/>

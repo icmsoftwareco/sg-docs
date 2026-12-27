@@ -21,7 +21,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Help Centre',
-			logo: { src: './src/assets/emblem.webp' },
+			logo: { light: './src/assets/brand/saravcloud-light.png', dark: './src/assets/brand/saravcloud-dark.png', alt: 'SaravCloud' },
 			favicon: '/logos/saravcloud-rent-icon.png',
 			customCss: ['./src/styles/brand.css'],
 			components: { Footer: './src/components/Footer.astro' },
@@ -33,7 +33,7 @@ export default defineConfig({
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
 				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
 				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.saravanaagroup.com/og.png' } },
-				{ tag: 'meta', attrs: { name: 'theme-color', content: '#0f2747' } },
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#0c0b0b' } },
 				{
 					tag: 'script',
 					attrs: { type: 'application/ld+json' },
@@ -83,6 +83,15 @@ export default defineConfig({
 				product('SaravCloud Space', 'spacecloud'),
 				product('TaskCloud', 'taskcloud'),
 				product('SaravCloud Pay', 'paycloud'),
+				{
+					label: 'SaravCloud Gate',
+					collapsed: true,
+					items: [
+						{ slug: 'gate' },
+						{ label: 'Getting started', items: [{ autogenerate: { directory: 'gate/getting-started' } }] },
+						{ label: 'How-to guides', items: [{ autogenerate: { directory: 'gate/how-to' } }] },
+					],
+				},
 				{ label: "What's new", slug: 'releases' },
 				{ label: 'Security and trust', slug: 'security' },
 			],

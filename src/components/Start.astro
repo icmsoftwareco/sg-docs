@@ -1,0 +1,33 @@
+---
+// A product's start page, laid out like a good developer portal: a help line, then the product on the left
+// (mark, one line, the quick-start button) and what you can do with it on the right, as tiles.
+import Icon from './Icon.astro';
+type Tile = { title: string; text: string; href: string; icon?: string; soon?: boolean };
+interface Props { mark: string; title: string; text: string; start: { text: string; href: string }; alt?: { text: string; href: string }; heading?: string; tiles: Tile[] }
+const { mark, title, text, start, alt, heading = 'What you can do', tiles } = Astro.props;
+---
+<div class="not-content">
+	<p class="sc-help"><Icon name="chat" /><span>Stuck? Tap <b>Help</b> in any app, or write to <a href="mailto:info@saravanaagroup.com">info@saravanaagroup.com</a>. We answer in one working day.</span></p>
+	<div class="sc-top">
+		<div class="sc-hero">
+			<img class="sc-mark" src={mark} alt="" width="64" height="64" />
+			<h1>{title}</h1>
+			<p>{text}</p>
+			<a class="sc-btn" href={start.href}>{start.text} <span aria-hidden="true">→</span></a>
+			{alt && <a class="sc-alt" href={alt.href}>{alt.text}</a>}
+		</div>
+		<div>
+			<h2 class="sc-h2">{heading}</h2>
+			<div class="sc-grid">
+				{tiles.map((t) => (
+					<a class="sc-tile" href={t.href}>
+						<Icon name={t.icon ?? 'book'} />
+						<b>{t.title}{t.soon && <em>Soon</em>}</b>
+						<span>{t.text}</span>
+					</a>
+				))}
+			</div>
+		</div>
+	</div>
+	<slot />
+</div>
