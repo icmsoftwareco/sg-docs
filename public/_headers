@@ -1,0 +1,8 @@
+# Cloudflare Pages: security headers; pages always fresh; Astro's named web files (/_astro/) cached for a year
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cache-Control: no-cache
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable

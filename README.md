@@ -2,7 +2,7 @@
 
 The public help site for every Saravanaa Group app (SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps,
 SaravCloud Drive, SaravCloud Mail, SaravCloud Gate):
-guides, quick answers, release notes and a security summary. Live at **https://docs.saravanaagroup.com**.
+guides, quick answers, release notes and a security summary. Live at **https://docs.saravcloud.com**.
 
 Built with [Astro Starlight](https://starlight.astro.build). Every push to `main` publishes the site (about 2 minutes).
 
@@ -64,4 +64,4 @@ Already done for every page, nothing to remember:
   a copy. Once translated, it is listed in its own right.
 
 After the site is live, add it to [Google Search Console](https://search.google.com/search-console) as a domain
-property and submit `https://docs.saravanaagroup.com/sitemap-index.xml`.
+property and submit `https://docs.saravcloud.com/sitemap-index.xml`.

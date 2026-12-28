@@ -17,7 +17,7 @@ const product = (label, dir) => ({
 });
 
 export default defineConfig({
-	site: 'https://docs.saravanaagroup.com',
+	site: 'https://docs.saravcloud.com',
 	integrations: [
 		starlight({
 			title: 'Help Centre',
@@ -28,11 +28,11 @@ export default defineConfig({
 			routeMiddleware: './src/routeData.ts',
 			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps, SaravCloud Drive and SaravCloud Mail by Saravanaa Group.',
 			head: [
-				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravanaagroup.com/og.png' } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravcloud.com/og.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
 				{ tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
-				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.saravanaagroup.com/og.png' } },
+				{ tag: 'meta', attrs: { name: 'twitter:image', content: 'https://docs.saravcloud.com/og.png' } },
 				{ tag: 'meta', attrs: { name: 'theme-color', content: '#0c0b0b' } },
 				{
 					tag: 'script',
@@ -50,7 +50,7 @@ export default defineConfig({
 							{
 								'@type': 'WebSite',
 								name: 'Saravanaa Group Help Centre',
-								url: 'https://docs.saravanaagroup.com/',
+								url: 'https://docs.saravcloud.com/',
 								publisher: { '@id': 'https://saravanaagroup.com/#org' },
 								inLanguage: ['en', 'ta'],
 							},

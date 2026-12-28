@@ -1,43 +1,47 @@
-# Builds the Help Centre and publishes it to GitHub Pages (docs.saravanaagroup.com) on every push to main.
+# Every push to main (and "Run workflow" by hand): build the Help Centre and publish it on Cloudflare Pages
+# (project "saravcloud-docs", address docs.saravcloud.com; test address https://saravcloud-docs.pages.dev).
+# Secrets: CLOUDFLARE_API_TOKEN (Account › Cloudflare Pages › Edit) and CLOUDFLARE_ACCOUNT_ID.
 name: Publish
+
 on:
   push:
     branches: [main]
+    paths-ignore: ["**.md"]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: cloudflare-pages
   cancel-in-progress: false
 
 jobs:
-  build:
+  publish:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      PROJECT: saravcloud-docs
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
           cache: npm
-      - run: npm ci
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: dist
-
-  deploy:
-    if: github.event_name != 'pull_request'
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v5
+      - name: Build
+        run: npm ci && npm run build && test -s dist/index.html
+      - name: Publish
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "::error::Add the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID"; exit 1; fi
+          npx --yes wrangler@4 pages project create "$PROJECT" --production-branch=main >/dev/null 2>&1 || true
+          npx --yes wrangler@4 pages deploy dist --project-name="$PROJECT" --branch=main --commit-dirty=true
+      - name: Live check (test address)
+        run: |
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 "https://$PROJECT.pages.dev/" || true)
+            [ "$code" = 200 ] && { echo "https://$PROJECT.pages.dev is live"; exit 0; }
+            sleep 5
+          done
+          echo "::error::https://$PROJECT.pages.dev answered ${code:-nothing}"; exit 1
