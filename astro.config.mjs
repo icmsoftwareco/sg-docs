@@ -26,7 +26,7 @@ export default defineConfig({
 			customCss: ['./src/styles/brand.css'],
 			components: { Footer: './src/components/Footer.astro' },
 			routeMiddleware: './src/routeData.ts',
-			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks and SaravCloud Pay by Saravanaa Group.',
+			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps, SaravCloud Drive and SaravCloud Mail by Saravanaa Group.',
 			head: [
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravanaagroup.com/og.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
@@ -83,6 +83,9 @@ export default defineConfig({
 				product('SaravCloud Space', 'spacecloud'),
 				product('SaravCloud Tasks', 'taskcloud'),
 				product('SaravCloud Pay', 'paycloud'),
+				product('SaravCloud SiteOps', 'siteops'),
+				product('SaravCloud Drive', 'drive'),
+				product('SaravCloud Mail', 'mail'),
 				{
 					label: 'SaravCloud Gate',
 					collapsed: true,
