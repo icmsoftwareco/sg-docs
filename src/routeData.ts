@@ -1,4 +1,4 @@
-// Search-friendly page titles: "Your daily routine – SaravCloud Rent Help | Saravanaa Group" instead of "… | Help Centre".
+// Search-friendly page titles: "Your daily routine – SaravCloud Rent Help | SaravCloud" instead of "… | Help Centre".
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 
 const PRODUCTS: Record<string, string> = { rentcloud: 'SaravCloud Rent', spacecloud: 'SaravCloud Space', taskcloud: 'SaravCloud Tasks', paycloud: 'SaravCloud Pay', gate: 'SaravCloud Gate', siteops: 'SaravCloud SiteOps', drive: 'SaravCloud Drive', mail: 'SaravCloud Mail' };
@@ -9,10 +9,10 @@ export const onRequest = defineRouteMiddleware((context) => {
 	const product = PRODUCTS[parts[0]];
 	const page = route.entry.data.title;
 	let title: string;
-	if (route.id === '' || route.id === 'ta') title = 'Saravanaa Group Help Centre: SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay';
-	else if (product && parts.length === 1) title = `${product} Help: guides and answers | Saravanaa Group`;
-	else if (product) title = `${page} – ${product} Help | Saravanaa Group`;
-	else title = `${page} | Saravanaa Group Help Centre`;
+	if (route.id === '' || route.id === 'ta') title = 'SaravCloud Help Centre: SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay';
+	else if (product && parts.length === 1) title = `${product} Help: guides and answers | SaravCloud`;
+	else if (product) title = `${page} – ${product} Help | SaravCloud`;
+	else title = `${page} | SaravCloud Help Centre`;
 	const t = route.head.find((h) => h.tag === 'title');
 	if (t) t.content = title;
 	// A Tamil page that is still the English text: send Google to the English page instead of listing a copy.

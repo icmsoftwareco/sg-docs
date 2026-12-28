@@ -42,16 +42,16 @@ export default defineConfig({
 						'@graph': [
 							{
 								'@type': 'Organization',
-								'@id': 'https://saravanaagroup.com/#org',
-								name: 'Saravanaa Group',
-								url: 'https://saravanaagroup.com',
-								logo: 'https://saravanaagroup.com/brand/logo.webp',
+								'@id': 'https://saravcloud.com/#org',
+								name: 'SaravCloud',
+								url: 'https://saravcloud.com/',
+								logo: 'https://saravcloud.com/assets/saravcloud-mark-lg.png',
 							},
 							{
 								'@type': 'WebSite',
-								name: 'Saravanaa Group Help Centre',
+								name: 'SaravCloud Help Centre',
 								url: 'https://docs.saravcloud.com/',
-								publisher: { '@id': 'https://saravanaagroup.com/#org' },
+								publisher: { '@id': 'https://saravcloud.com/#org' },
 								inLanguage: ['en', 'ta'],
 							},
 							...[
