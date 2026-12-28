@@ -8,7 +8,7 @@ sidebar:
 
 Three steps. About 10 minutes. Free.
 
-**[Sign up free →](https://taskcloud.saravanaagroup.com/signup)**
+**[Sign up free →](https://console.saravcloud.com/id/go/taskcloud?to=/signup)**
 
 ## 1. Add your team
 

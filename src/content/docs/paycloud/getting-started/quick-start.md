@@ -8,7 +8,7 @@ sidebar:
 
 Five steps. About 15 minutes. Free to start.
 
-**[Sign up free →](https://paycloud.saravanaagroup.com/signup)**
+**[Sign up free →](https://console.saravcloud.com/id/go/paycloud?to=/signup)**
 
 ![SaravCloud Pay Home: what to collect, what is late, what came in](../../../../assets/screens/paycloud/1-home.png)
 

@@ -8,7 +8,7 @@ sidebar:
 
 Five steps. About 20 minutes. Free to start.
 
-**[Sign up free →](https://rentcloud-app.saravanaagroup.com/signup)**
+**[Sign up free →](https://console.saravcloud.com/id/go/rentcloud?to=/signup)**
 
 ![SaravCloud Rent Home: rent due, payments and every lease at a glance](../../../../assets/screens/rentcloud/1-home.png)
 

@@ -55,10 +55,13 @@ export default defineConfig({
 								inLanguage: ['en', 'ta'],
 							},
 							...[
-								['SaravCloud Rent', 'https://rentcloud.saravanaagroup.com', 'Rental management for apartments and shops'],
-								['SaravCloud Space', 'https://spacecloud.saravanaagroup.com', 'Bookings for wedding halls and event venues'],
-								['SaravCloud Tasks', 'https://taskcloud.saravanaagroup.com', 'Free task app for field teams'],
-								['SaravCloud Pay', 'https://paycloud.saravanaagroup.com', 'Payments for businesses'],
+								['SaravCloud Rent', 'https://saravcloud.com/rentcloud/', 'Rental management for apartments and shops'],
+								['SaravCloud Space', 'https://saravcloud.com/spacecloud/', 'Bookings for wedding halls and event venues'],
+								['SaravCloud Tasks', 'https://saravcloud.com/taskcloud/', 'Free task app for field teams'],
+								['SaravCloud Pay', 'https://saravcloud.com/paycloud/', 'Payments for businesses'],
+								['SaravCloud SiteOps', 'https://saravcloud.com/siteops/', 'Field photos, notes and caller enquiries from site'],
+								['SaravCloud Drive', 'https://saravcloud.com/drive/', 'Business file storage'],
+								['SaravCloud Mail', 'https://saravcloud.com/mailcloud/', 'Email greetings and marketing'],
 							].map(([name, url, description]) => ({
 								'@type': 'SoftwareApplication',
 								name,

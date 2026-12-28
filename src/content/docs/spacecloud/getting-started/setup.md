@@ -8,7 +8,7 @@ sidebar:
 
 Five steps. About 30 minutes. **Hall setup** ticks each one off as you go.
 
-**[Sign up free →](https://spacecloud.saravanaagroup.com/signup)**
+**[Sign up free →](https://console.saravcloud.com/id/go/spacecloud?to=/signup)**
 
 ![SaravCloud Space Home](../../../../assets/screens/spacecloud/1-home.png)
 
