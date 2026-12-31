@@ -7,10 +7,10 @@ The newest release of each app. Every app shows its version at the foot of the m
 
 | App | Version | Released |
 | --- | --- | --- |
-| [SaravCloud Rent](/rentcloud/release-notes/) | 1.0.0 | 18 Dec 2026 |
-| [SaravCloud Space](/spacecloud/release-notes/) | 1.0.0 | 18 Dec 2026 |
-| [SaravCloud Tasks](/taskcloud/release-notes/) | 1.0.0 | 18 Dec 2026 |
-| [SaravCloud Pay](/paycloud/release-notes/) | 1.0.0 | 18 Dec 2026 |
+| [SaravCloud Rent](/rent/release-notes/) | 1.0.0 | 18 Dec 2026 |
+| [SaravCloud Space](/space/release-notes/) | 1.0.0 | 18 Dec 2026 |
+| [SaravCloud Tasks](/tasks/release-notes/) | 1.0.0 | 18 Dec 2026 |
+| [SaravCloud Pay](/pay/release-notes/) | 1.0.0 | 18 Dec 2026 |
 | [SaravCloud SiteOps](/siteops/release-notes/) | First release | 22 Dec 2026 |
 | [SaravCloud Drive](/drive/release-notes/) | First release | 19 Dec 2026 |
 | [SaravCloud Mail](/mail/release-notes/) | First release | 23 Dec 2026 |

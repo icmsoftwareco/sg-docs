@@ -39,5 +39,5 @@ lets the tenant read it on their phone before signing, and keeps the signed copy
 Rules for agreements (registration, stamp duty, notice) differ by state and change from time to time. Check them
 with a lawyer or your local registration office; SaravCloud Rent keeps the paperwork in order.
 
-Step by step in the app: [A new tenant, first call to move-in](/rentcloud/how-to/new-tenant/) and
-[One rental agreement](/rentcloud/how-to/agreement/).
+Step by step in the app: [A new tenant, first call to move-in](/rent/how-to/new-tenant/) and
+[One rental agreement](/rent/how-to/agreement/).

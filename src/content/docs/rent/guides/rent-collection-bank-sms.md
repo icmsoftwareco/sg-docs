@@ -35,4 +35,4 @@ Check each card and tap **Confirm**. The same SMS pasted twice is never added tw
 - **Who owes rent** is always up to date on the Home page and in Reports → Aged receivables.
 
 Paying vendors by UPI works the same way: paste the SMS in **Bills → Paste bank SMS** and each payment becomes a paid
-bill. See [Your daily routine](/rentcloud/how-to/daily-routine/).
+bill. See [Your daily routine](/rent/how-to/daily-routine/).

@@ -14,7 +14,7 @@ Three steps. About 10 minutes. Free.
 
 **Team → Add a person.** A name, a login (an email or a simple username) and a password. Choose **Staff** or **Owner**.
 
-No email? Make them a **private link** instead. See [Private links](/taskcloud/how-to/private-links/).
+No email? Make them a **private link** instead. See [Private links](/tasks/how-to/private-links/).
 
 ![Team: everyone, their login, and private links](../../../../assets/screens/taskcloud/6-team.png)
 

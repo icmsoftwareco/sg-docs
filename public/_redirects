@@ -1,0 +1,17 @@
+# Cloudflare Pages: old help addresses (Dec 2026 rename) forward to the new ones, so old links and search results still land.
+/rentcloud /rent/ 301
+/rentcloud/* /rent/:splat 301
+/ta/rentcloud /ta/rent/ 301
+/ta/rentcloud/* /ta/rent/:splat 301
+/spacecloud /space/ 301
+/spacecloud/* /space/:splat 301
+/ta/spacecloud /ta/space/ 301
+/ta/spacecloud/* /ta/space/:splat 301
+/paycloud /pay/ 301
+/paycloud/* /pay/:splat 301
+/ta/paycloud /ta/pay/ 301
+/ta/paycloud/* /ta/pay/:splat 301
+/taskcloud /tasks/ 301
+/taskcloud/* /tasks/:splat 301
+/ta/taskcloud /ta/tasks/ 301
+/ta/taskcloud/* /ta/tasks/:splat 301
