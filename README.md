@@ -58,7 +58,7 @@ Already done for every page, nothing to remember:
   one for every new page: one sentence, under 160 characters, naming the product and what the page helps with.
 - **Sitemap** (`/sitemap-index.xml`) and `robots.txt` are made by the build.
 - **Share picture:** `public/og.png` (1200×630) shows when a link is pasted into WhatsApp, LinkedIn or Facebook.
-- **Structured data:** Saravanaa Group as the organisation, and SaravCloud Rent, SaravCloud Space, TaskCloud and SaravCloud Pay as its
+- **Structured data:** Saravanaa Group as the organisation, and SaravCloud Rent, SaravCloud Space, SaravCloud Tasks and SaravCloud Pay as its
   apps, so Google can connect the names.
 - **Tamil:** a Tamil page that is still the English text tells Google to use the English page, so nothing counts as
   a copy. Once translated, it is listed in its own right.
