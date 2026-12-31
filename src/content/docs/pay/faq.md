@@ -24,6 +24,6 @@ sidebar:
 | Add a colleague | **Settings → Team** |
 | Put my logo on invoices | **Settings → Business** |
 
-**Can customers pay by card?** Not inside SaravCloud Pay yet. The pay page shows your bank details (and a UPI QR in India); the customer taps **I've already paid** and you record it.
+**Can customers pay by card?** Yes, once you connect Stripe (US and 40+ countries) or Razorpay (India) in **Settings › Payments**. The money goes to your own account and each payment is recorded by itself. Without a card connection, the pay page shows your bank details (and a UPI QR in India), and the customer taps **I've already paid**.
 
 **Is my data safe?** See [Security and trust](/security/).
