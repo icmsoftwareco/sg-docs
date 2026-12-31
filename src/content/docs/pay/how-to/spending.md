@@ -5,6 +5,10 @@ sidebar:
   order: 3
 ---
 
+## Suppliers
+
+**Suppliers → New supplier.** Their name, contact person, phone and email. Purchase orders and bills then pick them from a list.
+
 ## Expenses
 
 **New → Expense.** What it was for, the category, the amount and the receipt photo. For rent or software that comes every month, answer **Does it repeat?**

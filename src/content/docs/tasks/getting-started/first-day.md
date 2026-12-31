@@ -12,7 +12,7 @@ Three steps. About 10 minutes. Free.
 
 ## 1. Add your team
 
-**Team → Add a person.** A name, a login (an email or a simple username) and a password. Choose **Staff** or **Owner**.
+**Team → Add a person.** A name and their mobile number or email. They sign in with their SaravCloud account. Choose **Staff** or **Owner**. See [Add your team](/tasks/how-to/team/).
 
 No email? Make them a **private link** instead. See [Private links](/tasks/how-to/private-links/).
 
