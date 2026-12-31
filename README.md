@@ -1,7 +1,7 @@
 # sg-docs: Help Centre
 
 The public help site for every Saravanaa Group app (SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps,
-SaravCloud Drive, SaravCloud Mail, SaravCloud Gate):
+SaravCloud Drive, SaravCloud Mail, SaravCloud Sign, SaravCloud Gate):
 guides, quick answers, release notes and a security summary. Live at **https://docs.saravcloud.com**.
 
 Built with [Astro Starlight](https://starlight.astro.build). Every push to `main` publishes the site (about 2 minutes).

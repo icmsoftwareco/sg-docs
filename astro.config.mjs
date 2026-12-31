@@ -26,7 +26,7 @@ export default defineConfig({
 			customCss: ['./src/styles/brand.css'],
 			components: { Footer: './src/components/Footer.astro' },
 			routeMiddleware: './src/routeData.ts',
-			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps, SaravCloud Drive and SaravCloud Mail by Saravanaa Group.',
+			description: 'Guides, quick answers and release notes for SaravCloud Rent, SaravCloud Space, SaravCloud Tasks, SaravCloud Pay, SaravCloud SiteOps, SaravCloud Drive, SaravCloud Mail and SaravCloud Sign by Saravanaa Group.',
 			head: [
 				{ tag: 'meta', attrs: { property: 'og:image', content: 'https://docs.saravcloud.com/og.png' } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
@@ -62,6 +62,7 @@ export default defineConfig({
 								['SaravCloud SiteOps', 'https://saravcloud.com/siteops/', 'Field photos, notes and caller enquiries from site'],
 								['SaravCloud Drive', 'https://saravcloud.com/drive/', 'Business file storage'],
 								['SaravCloud Mail', 'https://saravcloud.com/mail/', 'Email greetings and marketing'],
+								['SaravCloud Sign', 'https://docs.saravcloud.com/sign/', 'E-signatures: send a PDF to sign on any phone'],
 							].map(([name, url, description]) => ({
 								'@type': 'SoftwareApplication',
 								name,
@@ -89,6 +90,7 @@ export default defineConfig({
 				product('SaravCloud SiteOps', 'siteops'),
 				product('SaravCloud Drive', 'drive'),
 				product('SaravCloud Mail', 'mail'),
+				product('SaravCloud Sign', 'sign'),
 				{
 					label: 'SaravCloud Gate',
 					collapsed: true,

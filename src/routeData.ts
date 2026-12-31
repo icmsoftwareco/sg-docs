@@ -1,7 +1,7 @@
 // Search-friendly page titles: "Your daily routine – SaravCloud Rent Help | SaravCloud" instead of "… | Help Centre".
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 
-const PRODUCTS: Record<string, string> = { rent: 'SaravCloud Rent', space: 'SaravCloud Space', tasks: 'SaravCloud Tasks', pay: 'SaravCloud Pay', gate: 'SaravCloud Gate', siteops: 'SaravCloud SiteOps', drive: 'SaravCloud Drive', mail: 'SaravCloud Mail' };
+const PRODUCTS: Record<string, string> = { rent: 'SaravCloud Rent', space: 'SaravCloud Space', tasks: 'SaravCloud Tasks', pay: 'SaravCloud Pay', gate: 'SaravCloud Gate', siteops: 'SaravCloud SiteOps', drive: 'SaravCloud Drive', mail: 'SaravCloud Mail', sign: 'SaravCloud Sign' };
 
 export const onRequest = defineRouteMiddleware((context) => {
 	const route = context.locals.starlightRoute;
