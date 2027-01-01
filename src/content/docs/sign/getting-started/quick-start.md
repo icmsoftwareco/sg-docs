@@ -24,7 +24,7 @@ Under **Who signs**, type each person's name and email. Tap **Add a person** for
 
 ## 3. Place the fields
 
-Pick a person, pick a field from the bar above the paper, then tap the page where it goes. Drag a field to move it. Tap it to change it or make it optional.
+Pick a person, pick a field from the bar above the paper, then tap the page where it goes. On a computer you can also drag a field onto the page. Drag a field to move it. Tap it to change it or make it optional. Or tap **Place for me** and keep the suggestions you want. See [Place fields](/sign/how-to/place-fields/).
 
 There are ten fields: **Signature**, **Initials**, **Name**, **Date signed**, **Text**, **Number**, **Tick box**, **Choice**, **Drop-down** and **Attachment**.
 

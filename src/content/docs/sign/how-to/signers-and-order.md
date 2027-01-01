@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Each person on a document has one part. Choose it under **Who signs**.
+Each person on a document has one part. Choose it under **Who signs**. To put their fields on the page, see [Place fields](/sign/how-to/place-fields/).
 
 | Part | What they do |
 |---|---|

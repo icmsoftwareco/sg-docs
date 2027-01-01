@@ -13,6 +13,14 @@ Signers never need an account. Your team does: they sign in with their SaravClou
 2. Type their email, pick a role and any groups.
 3. They get an invite that works for 7 days. A new invite to the same email replaces the old one.
 
+## SaravCloud accounts
+
+When someone signs in with their SaravCloud account and the email on it is verified, every open invite to that email is accepted at once. They don't need the invite link.
+
+The Team page shows **SaravCloud account** next to people who sign in that way, and **Local sign-in** for the rest.
+
+Their role is set here and counts in SaravCloud Sign only. Their SaravCloud account says who they are, not what they can do in each app.
+
 ## Roles
 
 | Role | Can |
