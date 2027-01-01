@@ -2,7 +2,7 @@
 title: Connect SaravCloud Rent with an app key
 description: "Make an app key in SaravCloud Drive so SaravCloud Rent and other SaravCloud apps can keep their files there."
 sidebar:
-  order: 4
+  order: 5
 ---
 
 An app key lets another SaravCloud app keep its files in SaravCloud Drive.

@@ -27,7 +27,7 @@ Open **Trash**, right-click it and choose **Put Back**.
 Only from the Trash, after the time you set. Retention rules wait for your approval.
 
 **Can I share a file with a link?**
-Not yet. Download it and send it.
+Yes. Open its **Share…** window and tap **Make link**. See [Share files and folders](/drive/how-to/sharing/).
 
 **Who can change the rules?**
 Owners and admins.

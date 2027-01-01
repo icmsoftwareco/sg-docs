@@ -2,7 +2,7 @@
 title: Storage and activity
 description: "See what uses space in SaravCloud Drive, clean up old versions and the Trash, and download the activity log."
 sidebar:
-  order: 5
+  order: 6
 ---
 
 ## What uses space

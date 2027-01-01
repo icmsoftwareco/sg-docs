@@ -2,7 +2,7 @@
 title: Connect an AI assistant
 description: "Connect Claude, ChatGPT or another AI assistant to SaravCloud Drive so it can find your files. It reads only."
 sidebar:
-  order: 6
+  order: 7
 ---
 
 An AI assistant can find files for you: “Find last month's lease PDFs.” It reads file names, folders, sizes and history. It can't open, share, move or delete files.

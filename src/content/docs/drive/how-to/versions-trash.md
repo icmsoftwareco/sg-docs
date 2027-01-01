@@ -2,7 +2,7 @@
 title: Versions and the Trash
 description: "Upload a new version of a file, restore an old one, and put back files from the Trash in SaravCloud Drive."
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## New version

@@ -2,7 +2,7 @@
 title: Retention rules and legal holds
 description: "Keep files for as long as the law asks with SaravCloud Drive retention rules, and lock a folder with a legal hold."
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Keep records as long as you must. Then delete them, with your approval.

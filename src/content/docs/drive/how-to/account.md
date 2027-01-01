@@ -2,7 +2,7 @@
 title: Your mobile and emails
 description: "Add a mobile number to sign in to SaravCloud Drive with a text code, and choose which emails owners and admins get."
 sidebar:
-  order: 7
+  order: 8
 ---
 
 Open **Your account** (or **Emails and mobile** in the account menu).
